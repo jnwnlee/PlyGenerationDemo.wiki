@@ -1,0 +1,18 @@
+Welcome to the PlyGenerationDemo wiki!
+
+Goal: Playlist Title Generation
+Input: Track Sequence
+Output: Title Sequence
+Scenario:
+0. Initialize
+    - DB
+    - pretrained model
+    - UI
+1. User picks the tracks from track lists.
+    - User searches the track
+    - Track info exists in the DB
+    - Track { uid, track_name, artist_name, tags }
+2. Track list is given as an input of the model
+    - Track list will be a type of an array or a list
+3. The model returns the playlist title
+    
